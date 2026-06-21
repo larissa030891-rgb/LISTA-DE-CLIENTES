@@ -22,6 +22,7 @@ fetch ("https://crudcrud.com/api/4f9debc768c8448b9636373850751716/cliente",{
 } ) .then(() => {
     listaCliente()
     })
+}
       
 
 document.getElementById("cadastrar")
@@ -46,6 +47,7 @@ function listaCliente() {
                 li.innerText = cliente.nome + " - " + cliente.email
 
                 lista.appendChild(li)
+                console.log(clientes)
 
             })
 
@@ -56,4 +58,3 @@ function listaCliente() {
 document.addEventListener("DOMContentLoaded", function () {
     listaCliente()
 })
-}
